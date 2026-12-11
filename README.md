@@ -41,12 +41,26 @@
 
 # 🚀 Tech Stack
 
+<div align="center">
+
+### 💻 Linguagens de Programação
 <p>
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,mysql,git,github,vscode"/>
-
+<img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,js"/>
 </p>
 
+### 🗄️ Banco de Dados
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgresql"/>
+</p>
+
+### 🛠️ Ferramentas e Tecnologias
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+</p>
+
+</div>
+
+---
 ---
 
 # 📊 Estatísticas do GitHub
